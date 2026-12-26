@@ -27,10 +27,13 @@
 - 关键限制：更正共识标签非独立盲判（初版独立 5 类 κ=0.363/三类67点 κ=0.385；更正 90/90 一致 κ=1.000 仅共识）；GLC 弱标签针叶仅约 0.6%、866/899（96.3%）竹/混交归阔叶；产品一致性≠真实精度；E4 不是云下真实精度/不宣称抗云；三窗口非官方省界；DEM 为 DSM、无 GEE。
 - 数据来源：GLC_FCS10 2023 Zenodo record 14729665（两包 MD5 e07350432684b06bb7aacc9d58907827 / 124483de40b0198ae19d2e0213550c20）；Sentinel-2 L2A：Element84 Earth Search STAC/sentinel-cogs COG；DEM：Copernicus GLO-30；Wayback 目视核验 release 11351（2019-10-09）/47963（2023-06-29）。2019 实地调查原始资料与照片仅限项目内部科研使用，遵循原项目授权与隐私要求。
 
-## 未包含在本仓库的 EBS 大文件（如实说明）
-- 18 个训练好的 `best.pt`（约 1.66 GB）、重训 RF 的 3 个 `model.joblib`（约 3.4 GB）、GLC 4 个原始 TIFF + 15 个 DEM TIFF（约 1.2 GB）在 AWS EBS 备份 `/home/ubuntu/fujian_forest_evidence_20261226/`（`models_best/`、`models_rf/`、`data_backup/`），因实例处于 Stopped 且本机无 AWS 凭据，本次未能取回上传；需要时请启动 GPU 实例并提供新公网 IP，我可再补传（可放 Release assets）。
-- 训练期临时缓存（`data/cache` 1,400 patch 张量、`data/e4_cache` npz 等）存于 NVMe，随实例停机已清空且未备份；可用本仓库 `src/` 脚本与划分/场景清单从 STAC/COG 与 GLC/DEM 重建。
-- 第三方参考论文 PDF 与参考图版截图（版权文件）不在仓库内；本地 `skills/` 另行保存。
+## EBS 大文件（已上传 GitHub Release，2026-12-27 更新）
+- Release 页面：https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/tag/ebs-training-artifacts-20261226
+- 共 **64 个资产、6,547,880,240 B（约 6.10 GiB）**：18 个训练好的 `best.pt`（E2 三架构 C17×3 seeds + E3 U-Net C10/C13/C14×3 seeds）；3 个 RF `model.joblib`（s42/s43/s44，各约 1.18 GB）+ `rf_train_X/y/keys` + 重要性/混淆矩阵；GLC_FCS10 原始 4 个 TIFF + Copernicus DEM 原始 15 个 TIFF（约 1.20 GB）；`docs/` 与最终证据包 `evidence_bundle_final_20261226.tar.gz`。
+- 资产名规则：相对 EBS 目录 `/home/ubuntu/fujian_forest_evidence_20261226` 的路径把 `/` 换成 `__`（例如 `models_best__runs__E2__unet__C17__s42__best.pt`、`models_rf__s42__model.joblib`、`data_backup__glc__GLC_FCS10_2023_E115N30.tif`、`docs__annotation_protocol.md`）。还原路径用仓库根 `EBS_RELEASE_MANIFEST.json`（含 name/原相对路径 rel/size/asset id/URL）。
+- 上传完成后已对 GPU 实例 `i-0ca0077db5dc46ad5` 执行 OS 关机（`sudo poweroff`，EBS 卷保留）；本次数据已全部从 EBS 备份转到本仓库 Release 云端副本。
+- 训练期临时缓存（`data/cache` 1,400 patch 张量、`data/e4_cache` npz 等）不在 EBS 备份中（NVMe 停机已清空），需按 `src/` 脚本与划分/清单重建；第三方参考论文 PDF 不在仓库内。
+- 本地直连 GitHub Release CDN 速率受限（单流 ~20 KB/s、64 路并行 ~0.31 MB/s），因此本地磁盘目前未完整落盘 6.1 GiB；数据以本 Release 副本为准，可在网络条件好的环境直接下载或后续再同步。
 
 ## 复现入口
 - 主要脚本：`src/`（训练/推理/评估/统计、`eval_points_*.py`、`eval2019_stats.py`、`make_tables.py`、`make_figures.py`、`make_fig4.py`、`screen_2019_s2.py`、`audit_2019_glc.py` 等）；论文 Word/公式/制图脚本在 `02_paper_materials.zip` 内 `paper/`。
