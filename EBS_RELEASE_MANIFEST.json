@@ -1,0 +1,514 @@
+[
+ {
+  "name": "models_rf__s44__model.joblib",
+  "rel": "models_rf/s44/model.joblib",
+  "size": 1186020049,
+  "id": 947544688,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/models_rf__s44__model.joblib",
+  "sec": 63.1
+ },
+ {
+  "name": "models_rf__s42__model.joblib",
+  "rel": "models_rf/s42/model.joblib",
+  "size": 1185156289,
+  "id": 947549612,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/models_rf__s42__model.joblib",
+  "sec": 54.2
+ },
+ {
+  "name": "models_rf__s43__model.joblib",
+  "rel": "models_rf/s43/model.joblib",
+  "size": 1183009249,
+  "id": 947554218,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/models_rf__s43__model.joblib",
+  "sec": 32.6
+ },
+ {
+  "name": "data_backup__glc__GLC_FCS10_2023_E115N30.tif",
+  "rel": "data_backup/glc/GLC_FCS10_2023_E115N30.tif",
+  "size": 308760562,
+  "id": 947557014,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/data_backup__glc__GLC_FCS10_2023_E115N30.tif",
+  "sec": 25.4
+ },
+ {
+  "name": "models_best__runs__E2__segformer__C17__s42__best.pt",
+  "rel": "models_best/runs/E2/segformer/C17/s42/best.pt",
+  "size": 99175329,
+  "id": 947559088,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/models_best__runs__E2__segformer__C17__s42__best.pt",
+  "sec": 15.1
+ },
+ {
+  "name": "models_best__runs__E2__segformer__C17__s44__best.pt",
+  "rel": "models_best/runs/E2/segformer/C17/s44/best.pt",
+  "size": 99175329,
+  "id": 947560529,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/models_best__runs__E2__segformer__C17__s44__best.pt",
+  "sec": 4.0
+ },
+ {
+  "name": "models_best__runs__E2__segformer__C17__s43__best.pt",
+  "rel": "models_best/runs/E2/segformer/C17/s43/best.pt",
+  "size": 99175329,
+  "id": 947560853,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/models_best__runs__E2__segformer__C17__s43__best.pt",
+  "sec": 4.6
+ },
+ {
+  "name": "models_best__runs__E2__unet__C17__s42__best.pt",
+  "rel": "models_best/runs/E2/unet/C17/s42/best.pt",
+  "size": 98081087,
+  "id": 947561264,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/models_best__runs__E2__unet__C17__s42__best.pt",
+  "sec": 5.1
+ },
+ {
+  "name": "models_best__runs__E2__unet__C17__s44__best.pt",
+  "rel": "models_best/runs/E2/unet/C17/s44/best.pt",
+  "size": 98081087,
+  "id": 947561674,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/models_best__runs__E2__unet__C17__s44__best.pt",
+  "sec": 27.7
+ },
+ {
+  "name": "models_best__runs__E2__unet__C17__s43__best.pt",
+  "rel": "models_best/runs/E2/unet/C17/s43/best.pt",
+  "size": 98081087,
+  "id": 947564129,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/models_best__runs__E2__unet__C17__s43__best.pt",
+  "sec": 16.4
+ },
+ {
+  "name": "models_best__runs__E3__unet__C14__s42__best.pt",
+  "rel": "models_best/runs/E3/unet/C14/s42/best.pt",
+  "size": 98043455,
+  "id": 947565475,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/models_best__runs__E3__unet__C14__s42__best.pt",
+  "sec": 17.6
+ },
+ {
+  "name": "models_best__runs__E3__unet__C14__s44__best.pt",
+  "rel": "models_best/runs/E3/unet/C14/s44/best.pt",
+  "size": 98043455,
+  "id": 947566988,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/models_best__runs__E3__unet__C14__s44__best.pt",
+  "sec": 3.6
+ },
+ {
+  "name": "models_best__runs__E3__unet__C14__s43__best.pt",
+  "rel": "models_best/runs/E3/unet/C14/s43/best.pt",
+  "size": 98043455,
+  "id": 947567221,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/models_best__runs__E3__unet__C14__s43__best.pt",
+  "sec": 14.6
+ },
+ {
+  "name": "models_best__runs__E3__unet__C13__s42__best.pt",
+  "rel": "models_best/runs/E3/unet/C13/s42/best.pt",
+  "size": 98030911,
+  "id": 947568236,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/models_best__runs__E3__unet__C13__s42__best.pt",
+  "sec": 4.0
+ },
+ {
+  "name": "models_best__runs__E3__unet__C13__s44__best.pt",
+  "rel": "models_best/runs/E3/unet/C13/s44/best.pt",
+  "size": 98030911,
+  "id": 947568574,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/models_best__runs__E3__unet__C13__s44__best.pt",
+  "sec": 4.5
+ },
+ {
+  "name": "models_best__runs__E3__unet__C13__s43__best.pt",
+  "rel": "models_best/runs/E3/unet/C13/s43/best.pt",
+  "size": 98030911,
+  "id": 947568971,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/models_best__runs__E3__unet__C13__s43__best.pt",
+  "sec": 16.9
+ },
+ {
+  "name": "models_best__runs__E3__unet__C10__s42__best.pt",
+  "rel": "models_best/runs/E3/unet/C10/s42/best.pt",
+  "size": 97993279,
+  "id": 947572979,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/models_best__runs__E3__unet__C10__s42__best.pt",
+  "sec": 39.5
+ },
+ {
+  "name": "models_best__runs__E3__unet__C10__s44__best.pt",
+  "rel": "models_best/runs/E3/unet/C10/s44/best.pt",
+  "size": 97993279,
+  "id": 947573275,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/models_best__runs__E3__unet__C10__s44__best.pt",
+  "sec": 12.0
+ },
+ {
+  "name": "models_best__runs__E3__unet__C10__s43__best.pt",
+  "rel": "models_best/runs/E3/unet/C10/s43/best.pt",
+  "size": 97993279,
+  "id": 947574063,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/models_best__runs__E3__unet__C10__s43__best.pt",
+  "sec": 14.7
+ },
+ {
+  "name": "models_best__runs__E2__dlv3p__C17__s42__best.pt",
+  "rel": "models_best/runs/E2/dlv3p/C17/s42/best.pt",
+  "size": 90093828,
+  "id": 947575150,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/models_best__runs__E2__dlv3p__C17__s42__best.pt",
+  "sec": 4.1
+ },
+ {
+  "name": "models_best__runs__E2__dlv3p__C17__s44__best.pt",
+  "rel": "models_best/runs/E2/dlv3p/C17/s44/best.pt",
+  "size": 90093828,
+  "id": 947575500,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/models_best__runs__E2__dlv3p__C17__s44__best.pt",
+  "sec": 3.8
+ },
+ {
+  "name": "models_best__runs__E2__dlv3p__C17__s43__best.pt",
+  "rel": "models_best/runs/E2/dlv3p/C17/s43/best.pt",
+  "size": 90093828,
+  "id": 947575816,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/models_best__runs__E2__dlv3p__C17__s43__best.pt",
+  "sec": 18.2
+ },
+ {
+  "name": "data_backup__glc__GLC_FCS10_2023_E115N25.tif",
+  "rel": "data_backup/glc/GLC_FCS10_2023_E115N25.tif",
+  "size": 88310618,
+  "id": 947577277,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/data_backup__glc__GLC_FCS10_2023_E115N25.tif",
+  "sec": 24.2
+ },
+ {
+  "name": "data_backup__glc__GLC_FCS10_2023_E120N30.tif",
+  "rel": "data_backup/glc/GLC_FCS10_2023_E120N30.tif",
+  "size": 86533398,
+  "id": 947579018,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/data_backup__glc__GLC_FCS10_2023_E120N30.tif",
+  "sec": 14.4
+ },
+ {
+  "name": "data_backup__glc__GLC_FCS10_2023_E120N25.tif",
+  "rel": "data_backup/glc/GLC_FCS10_2023_E120N25.tif",
+  "size": 50088856,
+  "id": 947580362,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/data_backup__glc__GLC_FCS10_2023_E120N25.tif",
+  "sec": 2.8
+ },
+ {
+  "name": "data_backup__dem__Copernicus_DSM_COG_10_N28_00_E117_00_DEM.tif",
+  "rel": "data_backup/dem/Copernicus_DSM_COG_10_N28_00_E117_00_DEM.tif",
+  "size": 49797070,
+  "id": 947580604,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/data_backup__dem__Copernicus_DSM_COG_10_N28_00_E117_00_DEM.tif",
+  "sec": 17.9
+ },
+ {
+  "name": "data_backup__dem__Copernicus_DSM_COG_10_N24_00_E116_00_DEM.tif",
+  "rel": "data_backup/dem/Copernicus_DSM_COG_10_N24_00_E116_00_DEM.tif",
+  "size": 49210419,
+  "id": 947582277,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/data_backup__dem__Copernicus_DSM_COG_10_N24_00_E116_00_DEM.tif",
+  "sec": 3.7
+ },
+ {
+  "name": "data_backup__dem__Copernicus_DSM_COG_10_N27_00_E116_00_DEM.tif",
+  "rel": "data_backup/dem/Copernicus_DSM_COG_10_N27_00_E116_00_DEM.tif",
+  "size": 49107471,
+  "id": 947582703,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/data_backup__dem__Copernicus_DSM_COG_10_N27_00_E116_00_DEM.tif",
+  "sec": 16.3
+ },
+ {
+  "name": "data_backup__dem__Copernicus_DSM_COG_10_N24_00_E117_00_DEM.tif",
+  "rel": "data_backup/dem/Copernicus_DSM_COG_10_N24_00_E117_00_DEM.tif",
+  "size": 48536513,
+  "id": 947584225,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/data_backup__dem__Copernicus_DSM_COG_10_N24_00_E117_00_DEM.tif",
+  "sec": 2.4
+ },
+ {
+  "name": "data_backup__dem__Copernicus_DSM_COG_10_N28_00_E118_00_DEM.tif",
+  "rel": "data_backup/dem/Copernicus_DSM_COG_10_N28_00_E118_00_DEM.tif",
+  "size": 48529797,
+  "id": 947584401,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/data_backup__dem__Copernicus_DSM_COG_10_N28_00_E118_00_DEM.tif",
+  "sec": 2.3
+ },
+ {
+  "name": "data_backup__dem__Copernicus_DSM_COG_10_N27_00_E118_00_DEM.tif",
+  "rel": "data_backup/dem/Copernicus_DSM_COG_10_N27_00_E118_00_DEM.tif",
+  "size": 48305153,
+  "id": 947584584,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/data_backup__dem__Copernicus_DSM_COG_10_N27_00_E118_00_DEM.tif",
+  "sec": 2.4
+ },
+ {
+  "name": "data_backup__dem__Copernicus_DSM_COG_10_N26_00_E117_00_DEM.tif",
+  "rel": "data_backup/dem/Copernicus_DSM_COG_10_N26_00_E117_00_DEM.tif",
+  "size": 48149516,
+  "id": 947584799,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/data_backup__dem__Copernicus_DSM_COG_10_N26_00_E117_00_DEM.tif",
+  "sec": 16.9
+ },
+ {
+  "name": "data_backup__dem__Copernicus_DSM_COG_10_N26_00_E116_00_DEM.tif",
+  "rel": "data_backup/dem/Copernicus_DSM_COG_10_N26_00_E116_00_DEM.tif",
+  "size": 48050686,
+  "id": 947585975,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/data_backup__dem__Copernicus_DSM_COG_10_N26_00_E116_00_DEM.tif",
+  "sec": 14.3
+ },
+ {
+  "name": "data_backup__dem__Copernicus_DSM_COG_10_N27_00_E117_00_DEM.tif",
+  "rel": "data_backup/dem/Copernicus_DSM_COG_10_N27_00_E117_00_DEM.tif",
+  "size": 47922237,
+  "id": 947587087,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/data_backup__dem__Copernicus_DSM_COG_10_N27_00_E117_00_DEM.tif",
+  "sec": 2.5
+ },
+ {
+  "name": "data_backup__dem__Copernicus_DSM_COG_10_N26_00_E118_00_DEM.tif",
+  "rel": "data_backup/dem/Copernicus_DSM_COG_10_N26_00_E118_00_DEM.tif",
+  "size": 47913201,
+  "id": 947587307,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/data_backup__dem__Copernicus_DSM_COG_10_N26_00_E118_00_DEM.tif",
+  "sec": 2.7
+ },
+ {
+  "name": "data_backup__dem__Copernicus_DSM_COG_10_N25_00_E118_00_DEM.tif",
+  "rel": "data_backup/dem/Copernicus_DSM_COG_10_N25_00_E118_00_DEM.tif",
+  "size": 47596415,
+  "id": 947587511,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/data_backup__dem__Copernicus_DSM_COG_10_N25_00_E118_00_DEM.tif",
+  "sec": 3.2
+ },
+ {
+  "name": "data_backup__dem__Copernicus_DSM_COG_10_N25_00_E116_00_DEM.tif",
+  "rel": "data_backup/dem/Copernicus_DSM_COG_10_N25_00_E116_00_DEM.tif",
+  "size": 47487470,
+  "id": 947587795,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/data_backup__dem__Copernicus_DSM_COG_10_N25_00_E116_00_DEM.tif",
+  "sec": 2.6
+ },
+ {
+  "name": "data_backup__dem__Copernicus_DSM_COG_10_N25_00_E117_00_DEM.tif",
+  "rel": "data_backup/dem/Copernicus_DSM_COG_10_N25_00_E117_00_DEM.tif",
+  "size": 47355253,
+  "id": 947588029,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/data_backup__dem__Copernicus_DSM_COG_10_N25_00_E117_00_DEM.tif",
+  "sec": 15.6
+ },
+ {
+  "name": "data_backup__dem__Copernicus_DSM_COG_10_N28_00_E116_00_DEM.tif",
+  "rel": "data_backup/dem/Copernicus_DSM_COG_10_N28_00_E116_00_DEM.tif",
+  "size": 45044023,
+  "id": 947589215,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/data_backup__dem__Copernicus_DSM_COG_10_N28_00_E116_00_DEM.tif",
+  "sec": 25.1
+ },
+ {
+  "name": "data_backup__dem__Copernicus_DSM_COG_10_N24_00_E118_00_DEM.tif",
+  "rel": "data_backup/dem/Copernicus_DSM_COG_10_N24_00_E118_00_DEM.tif",
+  "size": 19627671,
+  "id": 947591281,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/data_backup__dem__Copernicus_DSM_COG_10_N24_00_E118_00_DEM.tif",
+  "sec": 1.8
+ },
+ {
+  "name": "models_rf__rf_train_X.npy",
+  "rel": "models_rf/rf_train_X.npy",
+  "size": 10200128,
+  "id": 947591414,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/models_rf__rf_train_X.npy",
+  "sec": 3.1
+ },
+ {
+  "name": "models_rf__rf_train_keys.csv",
+  "rel": "models_rf/rf_train_keys.csv",
+  "size": 5846684,
+  "id": 947591648,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/models_rf__rf_train_keys.csv",
+  "sec": 1.3
+ },
+ {
+  "name": "evidence_bundle_final_20261226.tar.gz",
+  "rel": "evidence_bundle_final_20261226.tar.gz",
+  "size": 5356363,
+  "id": 947591740,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/evidence_bundle_final_20261226.tar.gz",
+  "sec": 1.2
+ },
+ {
+  "name": "models_rf__rf_train_y.npy",
+  "rel": "models_rf/rf_train_y.npy",
+  "size": 1200128,
+  "id": 947591838,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/models_rf__rf_train_y.npy",
+  "sec": 3.7
+ },
+ {
+  "name": "docs__福建森林识别_实验执行路线图_v3.2_执行修订版.md",
+  "rel": "docs/福建森林识别_实验执行路线图_v3.2_执行修订版.md",
+  "size": 179505,
+  "id": 947592097,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/docs__._._v3.2_.md",
+  "sec": 1.1
+ },
+ {
+  "name": "docs__福建森林识别_实验执行路线图_v3.1_定稿.md",
+  "rel": "docs/福建森林识别_实验执行路线图_v3.1_定稿.md",
+  "size": 167827,
+  "id": 947592184,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/docs__._._v3.1_.md",
+  "sec": 0.7
+ },
+ {
+  "name": "docs__福建森林识别_实验方案_v1.9_最终定稿.md",
+  "rel": "docs/福建森林识别_实验方案_v1.9_最终定稿.md",
+  "size": 62886,
+  "id": 947592228,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/docs__._._v1.9_.md",
+  "sec": 0.7
+ },
+ {
+  "name": "docs__gemini_review_v3_full.md",
+  "rel": "docs/gemini_review_v3_full.md",
+  "size": 31061,
+  "id": 947592280,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/docs__gemini_review_v3_full.md",
+  "sec": 0.6
+ },
+ {
+  "name": "docs__福建森林语义分割_论文初稿_v1_2026-12-26.md",
+  "rel": "docs/福建森林语义分割_论文初稿_v1_2026-12-26.md",
+  "size": 21672,
+  "id": 947592335,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/docs__._._v1_2026-12-26.md",
+  "sec": 0.8
+ },
+ {
+  "name": "docs__最新有效版本与剩余步骤_2026-12-26.md",
+  "rel": "docs/最新有效版本与剩余步骤_2026-12-26.md",
+  "size": 15019,
+  "id": 947592384,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/docs__._2026-12-26.md",
+  "sec": 0.7
+ },
+ {
+  "name": "docs__收尾报告_实验状态与剩余缺口_2026-12-26.md",
+  "rel": "docs/收尾报告_实验状态与剩余缺口_2026-12-26.md",
+  "size": 10527,
+  "id": 947592443,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/docs__._._2026-12-26.md",
+  "sec": 0.9
+ },
+ {
+  "name": "docs__review_sheet_done_E4.csv",
+  "rel": "docs/review_sheet_done_E4.csv",
+  "size": 5272,
+  "id": 947592500,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/docs__review_sheet_done_E4.csv",
+  "sec": 0.7
+ },
+ {
+  "name": "docs__annotation_protocol.md",
+  "rel": "docs/annotation_protocol.md",
+  "size": 5072,
+  "id": 947592549,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/docs__annotation_protocol.md",
+  "sec": 0.6
+ },
+ {
+  "name": "docs__execution_log_2026-12-25.md",
+  "rel": "docs/execution_log_2026-12-25.md",
+  "size": 4549,
+  "id": 947592580,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/docs__execution_log_2026-12-25.md",
+  "sec": 1.7
+ },
+ {
+  "name": "docs__data_source_check.md",
+  "rel": "docs/data_source_check.md",
+  "size": 3001,
+  "id": 947592675,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/docs__data_source_check.md",
+  "sec": 0.7
+ },
+ {
+  "name": "stop_instances_response.json",
+  "rel": "stop_instances_response.json",
+  "size": 1624,
+  "id": 947592716,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/stop_instances_response.json",
+  "sec": 0.8
+ },
+ {
+  "name": "docs__highres_sources.csv",
+  "rel": "docs/highres_sources.csv",
+  "size": 1379,
+  "id": 947592781,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/docs__highres_sources.csv",
+  "sec": 0.8
+ },
+ {
+  "name": "models_rf__s42__rf_importance.csv",
+  "rel": "models_rf/s42/rf_importance.csv",
+  "size": 546,
+  "id": 947592830,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/models_rf__s42__rf_importance.csv",
+  "sec": 0.7
+ },
+ {
+  "name": "models_rf__s44__rf_importance.csv",
+  "rel": "models_rf/s44/rf_importance.csv",
+  "size": 545,
+  "id": 947592877,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/models_rf__s44__rf_importance.csv",
+  "sec": 0.7
+ },
+ {
+  "name": "models_rf__s43__rf_importance.csv",
+  "rel": "models_rf/s43/rf_importance.csv",
+  "size": 542,
+  "id": 947592914,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/models_rf__s43__rf_importance.csv",
+  "sec": 0.7
+ },
+ {
+  "name": "evidence_bundle_final_20261226.sha256",
+  "rel": "evidence_bundle_final_20261226.sha256",
+  "size": 105,
+  "id": 947592963,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/evidence_bundle_final_20261226.sha256",
+  "sec": 0.8
+ },
+ {
+  "name": "models_rf__s42__test_confusion_s42.csv",
+  "rel": "models_rf/s42/test_confusion_s42.csv",
+  "size": 74,
+  "id": 947593021,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/models_rf__s42__test_confusion_s42.csv",
+  "sec": 0.7
+ },
+ {
+  "name": "models_rf__s44__test_confusion_s44.csv",
+  "rel": "models_rf/s44/test_confusion_s44.csv",
+  "size": 74,
+  "id": 947593068,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/models_rf__s44__test_confusion_s44.csv",
+  "sec": 0.7
+ },
+ {
+  "name": "models_rf__s43__test_confusion_s43.csv",
+  "rel": "models_rf/s43/test_confusion_s43.csv",
+  "size": 74,
+  "id": 947593124,
+  "url": "https://github.com/xiejinchi52ken/fujian-forest-semantic-segmentation/releases/download/ebs-training-artifacts-20261226/models_rf__s43__test_confusion_s43.csv",
+  "sec": 0.7
+ }
+]
